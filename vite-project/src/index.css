@@ -1,0 +1,37 @@
+.app {
+  max-width: 600px;
+  margin: auto;
+  padding: 1rem;
+  text-align: center;
+  font-family: system-ui, sans-serif;
+}
+
+.week-list button {
+  margin: 0.3rem;
+  padding: 0.4rem 0.8rem;
+  border-radius: 10px;
+  border: none;
+  cursor: pointer;
+}
+
+.week-list .active {
+  background-color: #4caf50;
+  color: white;
+}
+
+.verse-card {
+  border: 1px solid #ddd;
+  border-radius: 12px;
+  margin: 0.5rem 0;
+  padding: 1rem;
+  text-align: left;
+}
+
+.verse-card.completed {
+  background-color: #d4edda;
+}
+
+.main-verse {
+  font-style: italic;
+  color: #555;
+}
